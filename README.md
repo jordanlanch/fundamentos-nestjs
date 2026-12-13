@@ -1,4 +1,4 @@
-> **Canonical remote**: `http://100.109.222.14:3005/jordan/fundamentos-nestjs.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/fundamentos-nestjs`.
+> **Official repo**: `http://100.109.222.14:3005/jordan/fundamentos-nestjs.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). All work lives here. Historical origin: `github.com/jordanlanch/fundamentos-nestjs`.
 
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo_text.svg" width="320" alt="Nest Logo" /></a>
